@@ -186,7 +186,7 @@ not retain creation-time stacks; capture records the current goroutine stack.
 Call `Flush(ctx)` or `Close(ctx)` during graceful shutdown, and inspect
 `Stats()` for queued, accepted, and dropped events. Delivery is best effort and
 an ungraceful process exit can lose queued events. See
-[`docs/issues.md`](https://github.com/poyrazK/faas/blob/main/docs/issues.md) for the full privacy and token guidance.
+[`docs/issues.md`](https://gregale.dev/docs/issues) for the full privacy and token guidance.
 
 Set `IssueReporterOptions.GroupingStrategy` to `"failure-site-v1"` to group by
 the nearest application reporting frame and a normalized message, or a stable
@@ -1372,11 +1372,11 @@ Current `sla` data includes optional `warning_percent` and, when retained entry 
 
 Issue actions support `merge` with `target_issue_id` and `split` with
 `member_issue_id`. Canonical details expose `group_members`; occurrences and
-activity retain `original_issue_id`. See [manual grouping and retained history](https://github.com/poyrazK/faas/blob/main/docs/issues-reference.md#reversible-manual-grouping).
+activity retain `original_issue_id`. See [manual grouping and retained history](https://gregale.dev/docs/issues-reference#reversible-manual-grouping).
 
 Use `cause-chain-v1` to group wrapped exceptions by the deepest complete reported
 cause. The dashboard preserves the outer exception and cause chain. See
-[Issues cause-aware grouping](https://github.com/poyrazK/faas/blob/main/docs/issues-reference.md#cause-aware-grouping) for
+[Issues cause-aware grouping](https://gregale.dev/docs/issues-reference#cause-aware-grouping) for
 language semantics, incomplete chains, and compatibility.
 
 Managed compute storage client loading and rotation are described in the

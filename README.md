@@ -40,7 +40,7 @@ but the SDK stays on 1.23 so a customer pinned to an older Go
 toolchain can still consume it.
 
 The SDK also verifies inbound Gregale webhook deliveries. See
-[`docs/webhook-receiver-verification.md`](https://github.com/poyrazK/faas/blob/main/docs/webhook-receiver-verification.md)
+[`docs/webhook-receiver-verification.md`](https://gregale.dev/docs/webhook-receiver-verification)
 for raw-body handling and delivery-ID deduplication guidance.
 
 `github.com/gregale-dev/gregale-go/auth` verifies application Auth access tokens

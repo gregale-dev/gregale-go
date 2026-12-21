@@ -50,7 +50,7 @@ middleware and `Authorize`. See
 
 Managed Go workloads can use the runtime Flags client, request middleware, and
 service transport from package `flags` (`github.com/gregale-dev/gregale-go/flags`;
-the `preview` names are deprecated aliases). See [the Go Flags guide](https://github.com/poyrazK/faas/blob/main/docs/flags.md#use-flags-in-a-go-http-application)
+the `preview` names are deprecated aliases). See [the Go Flags guide](https://gregale.dev/docs/flags#use-flags-in-a-go-http-application)
 for customer targeting, decision evidence, and propagation examples.
 
 ## Default and preview clients
